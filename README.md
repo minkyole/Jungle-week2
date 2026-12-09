@@ -1,3 +1,66 @@
+<div align="center">
+
+# 🧊 Week 02 · 기본 도형 · 피킹 · 기즈모
+
+**언리얼 스타일 오브젝트 구조 위에 만든 씬 에디터**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![DirectX 11](https://img.shields.io/badge/DirectX_11-107C10?style=for-the-badge&logo=xbox&logoColor=white)
+![HLSL](https://img.shields.io/badge/HLSL-5E5E5E?style=for-the-badge)
+![ImGui](https://img.shields.io/badge/ImGui-1E1E1E?style=for-the-badge)
+
+*크래프톤 정글 게임테크랩 4기 · 2주차 · 팀 프로젝트*
+
+</div>
+
+---
+
+## 📖 소개
+
+Cube · Plane · Sphere를 배치하고 마우스로 골라 기즈모로 편집하는 씬 에디터입니다. 저는 **기본 도형, 마우스 피킹, 기즈모 · 아웃라이너 UI**를 맡았습니다.
+
+## 🙋 내가 맡은 부분
+
+| | 기능 | 내용 |
+|:---:|---|---|
+| 🧊 | **기본 도형** | Cube, Plane, Sphere 컴포넌트 |
+| 🖱️ | **피킹** | AABB 검사로 후보를 먼저 거른 뒤 정밀 피킹 |
+| 🧭 | **에디터** | 기즈모 UI(선택 축 색상 유지, 월드축 고정), 아웃라이너, Place Actor, 카메라 초기 위치 |
+
+> 📂 **주요 파일:** `UCubeComp.cpp`, `USphereComp.cpp`, `UPrimitiveComponent.*`, `UResourceManager.cpp`
+
+## 🔁 동작 흐름
+
+```mermaid
+flowchart LR
+    A[마우스 클릭] --> B[화면 좌표 → 월드 레이]
+    B --> C[AABB 검사로 후보 추리기]
+    C --> D[정밀 피킹]
+    D --> E[오브젝트 선택]
+    E --> F[기즈모 축 드래그]
+    F --> G[Transform 갱신]
+    E --> H[아웃라이너 동기화]
+```
+
+## 🚀 빌드 및 실행
+
+`premake5.lua`로 솔루션을 생성한 뒤 Visual Studio 2022로 빌드합니다. (Windows · x64)
+
+## 👥 팀
+
+| 팀원 | 내 커밋 |
+|---|:---:|
+| ShinYongJun02, minkyole, rurain7763, Hminnim | 17개 (merge 제외) |
+
+> 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week2/releases/tag/v1.0)
+
+## 📄 원본 팀 README
+
+> 아래는 팀이 작성한 원본 README입니다.
+
+<details>
+<summary><b>펼쳐 보기</b></summary>
+
 # WEEK2 TEAM3
 
 DirectX 11 기반의 미니 3D 씬 에디터입니다. 언리얼 엔진의 오브젝트 모델(`UObject` / `USceneComponent` / `UPrimitiveComponent`)과
@@ -183,3 +246,13 @@ DX 좌표계(X=Right, Y=Up, Z=Front)로 변환합니다.
 ---
 
 그 외 수학, JSON 파싱, 메모리 할당은 모두 직접 구현했습니다.
+
+</details>
+
+---
+
+<div align="center">
+
+[📚 전체 주차 보기 · Jungle-TechLab](https://github.com/minkyole/Jungle-TechLab)
+
+</div>
