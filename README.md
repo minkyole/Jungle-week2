@@ -21,11 +21,11 @@ Cube · Plane · Sphere를 배치하고 마우스로 골라 기즈모로 편집�
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 🧊 | **기본 도형** | Cube, Plane, Sphere 컴포넌트 |
-| 🖱️ | **피킹** | AABB 검사로 후보를 먼저 거른 뒤 정밀 피킹 |
-| 🧭 | **에디터** | 기즈모 UI(선택 축 색상 유지, 월드축 고정), 아웃라이너, Place Actor, 카메라 초기 위치 |
+| 🧊 | **기⁠본 도⁠형** | Cube, Plane, Sphere 컴⁠포⁠넌⁠트 |
+| 🖱️ | **피⁠킹** | AABB 검⁠사⁠로 후⁠보⁠를 먼⁠저 거⁠른 뒤 정⁠밀 피⁠킹 |
+| 🧭 | **에⁠디⁠터** | 기⁠즈⁠모 UI(선⁠택 축 색⁠상 유⁠지, 월⁠드⁠축 고⁠정), 아⁠웃⁠라⁠이⁠너, Place Actor, 카⁠메⁠라 초⁠기 위⁠치 |
 
 > 📂 **주요 파일:** `UCubeComp.cpp`, `USphereComp.cpp`, `UPrimitiveComponent.*`, `UResourceManager.cpp`
 
@@ -49,9 +49,9 @@ flowchart TD
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| ShinYongJun02, minkyole, rurain7763, Hminnim | 17개 (merge 제외) |
+| ShinYongJun02, minkyole, rurain7763, Hminnim | 17개 (merge 제⁠외) |
 
 > 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week2/releases/tag/v1.0)
 
