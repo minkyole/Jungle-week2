@@ -34,13 +34,13 @@ Cube · Plane · Sphere를 배치하고 마우스로 골라 기즈모로 편집�
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
-    A[마우스 클릭] --> B[화면 좌표 → 월드 레이]
-    B --> C[AABB 검사로 후보 추리기]
+    A[마우스 클릭] --> B[화면 좌표 →<br/>월드 레이]
+    B --> C[AABB 검사로<br/>후보 추리기]
     C --> D[정밀 피킹]
     D --> E[오브젝트 선택]
-    E --> F[기즈모 축 드래그]
+    E --> F[기즈모 축<br/>드래그]
     F --> G[Transform 갱신]
-    E --> H[아웃라이너 동기화]
+    E --> H[아웃라이너<br/>동기화]
 ```
 
 ## 🚀 빌드 및 실행
