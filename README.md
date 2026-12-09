@@ -33,7 +33,7 @@ Cube · Plane · Sphere를 배치하고 마우스로 골라 기즈모로 편집�
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     A[마우스 클릭] --> B[화면 좌표 → 월드 레이]
     B --> C[AABB 검사로 후보 추리기]
     C --> D[정밀 피킹]
